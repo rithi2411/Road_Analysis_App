@@ -1,4 +1,4 @@
-# 🛣️ Road Analysis App
+# 🛣️ RoadSense - A Road Analysis App
 
 A crowdsourced road-roughness monitoring system built with phone sensors.
 
